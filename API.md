@@ -47,7 +47,7 @@ POST /users
 
 ##### Response: **200 OK**
 
-##### Could fail with:
+##### Could fail with
 
 - **40002** User Already created
 
@@ -71,7 +71,7 @@ POST /users/login
 - **X-Auth-Token** Access token for future user actions. Expires in 10 minutes from issued.
 - **X-Refresh-Token** Refresh token for expired access token. Never expires. 
 
-##### Could fail with:
+##### Could fail with
 
 - **40001** Invalid username or password
 
@@ -92,7 +92,7 @@ GET /users/refresh
 - **X-Auth-Token** New access token for future user actions. Expires in 10 minutes from issued.
 - **X-Refresh-Token** New refresh token for expired access token. Never expires. 
 
-##### Could fail with:
+##### Could fail with
 
 - **40004** Invalid access or refresh token
 
