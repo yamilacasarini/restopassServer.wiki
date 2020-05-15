@@ -56,12 +56,12 @@ Example:
 
 ##### Response: **200 OK**
 ##### Headers Response: 
-- *X-Auth-Token* Access token for future user actions. Expires in 10 minutes from issued.
-- *X-Refresh-Token* Refresh token for expired access token. Never expires. 
+- **X-Auth-Token** Access token for future user actions. Expires in 10 minutes from issued.
+- **X-Refresh-Token** Refresh token for expired access token. Never expires. 
 
 ##### Could fail with:
 
-- _40001_ Invalid username or password
+- **40001** Invalid username or password
 
 
 
