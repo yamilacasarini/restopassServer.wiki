@@ -1,1 +1,1 @@
-Footer de prueba
+Hecho con :two_hearts: por el team de RestoPass
