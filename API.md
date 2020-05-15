@@ -61,7 +61,7 @@ Example:
 
 ##### Could fail with:
 
-- *40001* Invalid username or password
+- _40001_ Invalid username or password
 
 
 
