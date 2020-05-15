@@ -49,7 +49,7 @@ POST /users
 
 ##### Could fail with:
 
-- 40002 User Already created
+- **40002** User Already created
 
 ##### 2. Login User
 
