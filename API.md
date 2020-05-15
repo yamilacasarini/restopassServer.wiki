@@ -30,6 +30,8 @@ Example:
 
 ##### 1. Register new user
 
+##### Request
+
 ```json
 {
     "email": "STRING",
@@ -46,6 +48,8 @@ Example:
 - 40002 User Already created
 
 ##### 2. Login User
+
+##### Request
 
 ```json
 {
