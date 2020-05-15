@@ -10,9 +10,9 @@ All exceptions in this API responses to the following model:
 
 ```json
 {
-    "code": INTEGER,
-    "httpStatusCode": INTEGER,
-    "message": STRING
+    "code": "INTEGER",
+    "httpStatusCode": "INTEGER",
+    "message": "STRING"
 }
 ```
 
@@ -25,5 +25,26 @@ Example:
     "message": "Invalid username or pass"
 }
 ```
+
+### Users
+
+##### 1. Register new user
+
+```json
+{
+    "email": "STRING",
+    "password": "STRING",
+    "name": "STRING",
+    "lastName": "STRING"
+}
+```
+
+###### Response: **200 OK**
+
+###### Could fail with: **40001 User Already created**
+
+
+
+
 
 
