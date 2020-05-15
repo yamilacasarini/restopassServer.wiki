@@ -40,15 +40,28 @@ Example:
 ```
 
 ##### Response: **200 OK**
+
+##### Could fail with:
+
+- 40002 User Already created
+
+##### 2. Login User
+
+```json
+{
+    "email": "STRING",
+    "password": "STRING"
+}
+```
+
+##### Response: **200 OK**
 ##### Headers Response: 
 - X-Auth-Token: Access token for future user actions. Expires in 10 minutes from issued.
 - X-Refresh-Token: Refresh token for expired access token. Never expires. 
 
 ##### Could fail with:
 
-- 40001 User Already created
-
-
+- 40001 Invalid username or password
 
 
 
