@@ -40,8 +40,13 @@ Example:
 ```
 
 ###### Response: **200 OK**
+Headers: 
+- X-Auth-Token: Access token for future user actions. Expires in 10 minutes from issued.
+- X-Refresh-Token: Refresh token for expired access token. Never expires. 
 
-###### Could fail with: **40001 User Already created**
+###### Could fail with:
+
+- 40001 User Already created
 
 
 
