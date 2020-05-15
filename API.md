@@ -4,7 +4,7 @@
 
 **Note 2:** Every request that need authentication (will be marked as *secure action*) must implement the X-Auth-Token header, providing the user token to validate him. 
 
-### Exceptions
+#### Exceptions
 
 All exceptions in this API responses to the following model: 
 
