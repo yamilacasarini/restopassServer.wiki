@@ -1,5 +1,3 @@
-### Users
-
 ##### 1. Register new user
 
 ```
