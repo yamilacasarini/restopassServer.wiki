@@ -1,4 +1,4 @@
-##### 1. Register new user
+#### 1. Register new user
 
 ```
 POST /users
