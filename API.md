@@ -1,4 +1,3 @@
-## Endpoints provided by the API
 
 **Note:** Every request with body must implement the Content-Type header with value "application/json".
 
