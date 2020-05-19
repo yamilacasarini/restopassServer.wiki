@@ -21,7 +21,7 @@ POST /users
 
 - **40002** User Already created
 
-##### 2. Login User
+### 2. Login User
 
 ```
 POST /users/login
@@ -45,7 +45,7 @@ POST /users/login
 
 - **40001** Invalid username or password
 
-##### 2. Refresh Access Token
+### 3. Refresh Access Token
 
 ```
 GET /users/refresh
