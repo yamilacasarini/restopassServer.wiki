@@ -64,4 +64,4 @@ GET /users/refresh
 
 ##### Could fail with
 
-- **40102** Invalid access or refresh token
+- **40004** Invalid access or refresh token
