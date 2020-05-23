@@ -71,7 +71,7 @@ GET restaurants/{lat}/{lng}
    "dishes" : [{
     "name": "STRING",
     "description": "STRING",
-    "topPlan" : "STRING"
+    "topPlan" : "STRING",
     "stars" : "DOUBLE"
 }],
    "stars" : "DOUBLE"
