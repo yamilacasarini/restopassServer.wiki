@@ -12,7 +12,7 @@ To access the app we have the domain [restopass.herokuapp.com](https://restopass
 
 #### How to run
 
-Play RestoPassApp class in the root of the project. That's it!
+Play RestoPassApp class in the project's root. That's it!
 
 #### How to contribute
 
@@ -28,7 +28,7 @@ All data is store in a cloud-based MongoDB. To achieve this we use Mlab + Mongo 
 
 The app is hosted in Heroku free cloud in Restopass Project. If the domain is not working, maybe the dyno went to sleep. You need permissions to wake him up.
 
-For further information on how to contribute to de Mongo Atlas Project or Heroku Project contact me! (Yami).
+For further information on how to contribute to the Mongo Atlas Project or Heroku Project contact me! (Yami).
 
 #### Exceptions
 
