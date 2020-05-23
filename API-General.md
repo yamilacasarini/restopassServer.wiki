@@ -1,7 +1,7 @@
 
 **Note:** Every request with body must implement the Content-Type header with value "application/json".
 
-**Note 2:** Every request that need authentication must implement the X-Auth-Token header, providing the user token to validate him. 
+**Note 2:** Every request that need authentication (all except user creation and login) must implement the X-Auth-Token header, providing the user token to validate him. 
 
 **Note 3:** In case none X-Auth-Token header is provide, userId header could be send with user's email. ONLY FOR TESTS.
 
