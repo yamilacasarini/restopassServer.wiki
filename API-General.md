@@ -5,6 +5,11 @@
 
 **Note 3:** In case none X-Auth-Token header is provide, userId header could be send with user's email. ONLY FOR TESTS.
 
+#### How to integrate
+
+The app is hosted in Heroku free cloud. To access it we have the domain restopass.herokuapp.com
+
+
 #### How to run
 
 Play RestoPassApp class in the root of the project. That's it!
@@ -15,7 +20,7 @@ We use a new branch for each new functionality. PR it to master BEFORE deploying
 
 #### How to deploy
 
-The app is hosted in Heroku free cloud. After merging all changes to the master branch, execute "git push heroku master" inside the project's folder. 
+After merging all changes to the master branch, execute "git push heroku master" inside the project's folder. 
 
 #### Architecture highlights to know
 
