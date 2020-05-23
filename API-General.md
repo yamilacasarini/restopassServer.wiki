@@ -19,7 +19,9 @@ The app is hosted in Heroku free cloud. After merging all changes to the master 
 
 #### Architecture highlights to know
 
-All data is store in a cloud-based MongoDB. To achieve this we use Mlab + Mongo Atlas. Before adding a new collection to the code you must create it in the remote DB, otherwise it will fail. For further information on how to contribute to de Mongo Atlas Project contact me! (Yami).
+All data is store in a cloud-based MongoDB. To achieve this we use Mlab + Mongo Atlas. Before adding a new collection to the code you must create it in the remote DB, otherwise it will fail. 
+
+For further information on how to contribute to de Mongo Atlas Project contact me! (Yami).
 
 #### Exceptions
 
