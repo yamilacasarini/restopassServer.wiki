@@ -7,7 +7,7 @@
 
 #### How to integrate
 
-The app is hosted in Heroku free cloud. To access it we have the domain [restopass.herokuapp.com](https://restopass.herokuapp.com/restaurants/test)
+To access the app we have the domain [restopass.herokuapp.com](https://restopass.herokuapp.com/restaurants/test)
 
 
 #### How to run
@@ -26,7 +26,9 @@ After merging all changes to the master branch, execute "git push heroku master"
 
 All data is store in a cloud-based MongoDB. To achieve this we use Mlab + Mongo Atlas. Before adding a new collection to the code you must create it in the remote DB, otherwise it will fail. 
 
-For further information on how to contribute to de Mongo Atlas Project contact me! (Yami).
+The app is hosted in Heroku free cloud in Restopass Project. If the domain is not working, maybe the dyno went to sleep. You need permissions to wake him up.
+
+For further information on how to contribute to de Mongo Atlas Project or Heroku Project contact me! (Yami).
 
 #### Exceptions
 
