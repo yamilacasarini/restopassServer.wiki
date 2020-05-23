@@ -27,9 +27,9 @@ GET /memberships
 ##### Response: 
 
 ```json
-{
+[{
    "membershipId" : "STRING",
    "price" : "STRING",
    "description" : "STRING"
-}
+}]
 ```
