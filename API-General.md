@@ -3,6 +3,8 @@
 
 **Note 2:** Every request that need authentication (will be marked as *secure action*) must implement the X-Auth-Token header, providing the user token to validate him. 
 
+**Note 3:** In case none X-Auth-Token header is provide, userId header could be send with user's email. ONLY FOR TESTS.
+
 #### Exceptions
 
 All exceptions in this API responses to the following model: 
