@@ -55,7 +55,7 @@ GET restaurants/{lat}/{lng}
 ##### Response: 
 
 ```json
-{
+[{
    "restaurantId" : "STRING",
    "name" : "STRING",
    "img" : "STRING",
@@ -75,7 +75,7 @@ GET restaurants/{lat}/{lng}
     "stars" : "DOUBLE"
 }],
    "stars" : "DOUBLE"
-}
+}]
 ```
 
 ### 4. Get restaurant by Tags
@@ -96,7 +96,7 @@ GET restaurants/
 ##### Response: 
 
 ```json
-{
+[{
    "restaurantId" : "STRING",
    "name" : "STRING",
    "img" : "STRING",
@@ -116,5 +116,5 @@ GET restaurants/
     "stars" : "DOUBLE"
 }],
    "stars" : "DOUBLE"
-}
+}]
 ```
