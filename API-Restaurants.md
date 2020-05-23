@@ -22,53 +22,58 @@ POST /restaurants
 }
 ```
 
+**Note:** The field openingDays accept some of MONDAY,TUESDAY,WEDNESDAY,THURSDAY,FRIDAY,SATURDAY,SUNDAY.
+
 ##### Response: **200 OK**
 
-##### Could fail with
-
-- **40002** User Already created
-
-### 2. Login User
+### 2. Add dishes
 
 ```
-POST /users/login
+POST restaurants/dishes/{restaurantId}
 ```
 
 ##### Request
 
 ```json
 {
-    "email": "STRING",
-    "password": "STRING"
+    "name": "STRING",
+    "description": "STRING",
+    "topPlan" : "STRING"
 }
 ```
+**Note:** The field topPlan accept one of BASIC,GOLD,PLATINUM
 
-##### Response: **200 OK**
-##### Headers Response
-- **X-Auth-Token** Access token for future user actions. Expires in 10 minutes from issued.
-- **X-Refresh-Token** Refresh token for expired access token. Never expires. 
-
-##### Could fail with
-
-- **40001** Invalid username or password
-
-### 3. Refresh Access Token
-
-```
-GET /users/refresh
-```
-
-##### Headers Request
-
-- **X-Auth-Token** Old Access Token.
-- **X-Refresh-Token** Refresh token.
 
 ##### Response: **200 OK**
 
-##### Headers Response
-- **X-Auth-Token** New access token for future user actions. Expires in 10 minutes from issued.
-- **X-Refresh-Token** New refresh token for expired access token. Never expires. 
+### 3. Get restaurant inside a Radius
 
-##### Could fail with
+```
+GET restaurants/{lat}/{lng}
+```
 
-- **40004** Invalid access or refresh token
+##### Response: 
+
+```json
+{
+   "restaurantId" : "STRING",
+   "name" : "STRING",
+   "img" : "STRING",
+   "address" : "STRING",
+   "latitude" : "DOUBLE",
+   "longitude" : "DOUBLE",
+   "tags" : "[STRING]",
+   "timeTable" : [{ 
+       "openingDays" : "[STRING]",
+       "openingHour" : "STRING",
+       "closingHour" : "STRING"
+     }],
+   "dishes" : [{
+    "name": "STRING",
+    "description": "STRING",
+    "topPlan" : "STRING"
+    "stars" : "DOUBLE"
+}],
+   "stars" : "DOUBLE"
+}
+```
