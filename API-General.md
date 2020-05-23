@@ -7,7 +7,7 @@
 
 #### How to integrate
 
-The app is hosted in Heroku free cloud. To access it we have the domain [restopass.herokuapp.com](restopass.herokuapp.com/restaurants/test)
+The app is hosted in Heroku free cloud. To access it we have the domain [restopass.herokuapp.com](https://restopass.herokuapp.com/restaurants/test)
 
 
 #### How to run
