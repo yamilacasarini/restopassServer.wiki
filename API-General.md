@@ -32,7 +32,7 @@ For further information on how to contribute to the Mongo Atlas Project or Herok
 
 #### Exceptions
 
-All exceptions in this API responses to the following model: 
+All exceptions in this API response to the following model: 
 
 ```json
 {
