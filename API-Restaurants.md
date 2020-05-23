@@ -38,10 +38,10 @@ POST restaurants/dishes/{restaurantId}
 {
     "name": "STRING",
     "description": "STRING",
-    "topPlan" : "STRING"
+    "topMembership" : "STRING"
 }
 ```
-**Note:** The field topPlan accept one of BASIC,GOLD,PLATINUM
+**Note:** The field topMembership accept one of BASIC,GOLD,PLATINUM
 
 
 ##### Response: **200 OK**
