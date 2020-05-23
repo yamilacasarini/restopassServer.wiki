@@ -1,0 +1,35 @@
+### 1. Register new membership
+
+```
+POST /memberships
+```
+
+##### Request
+
+```json
+{
+   "membershipId" : "STRING",
+   "price" : "STRING",
+   "description" : "STRING"
+}
+```
+
+**Note:** The field openingDays accept some of BASE,GOLD,PLATINUM.
+
+##### Response: **200 OK**
+
+### 2. Get memberships
+
+```
+GET /memberships
+```
+
+##### Response: 
+
+```json
+{
+   "membershipId" : "STRING",
+   "price" : "STRING",
+   "description" : "STRING"
+}
+```
