@@ -78,7 +78,7 @@ GET restaurants/{lat}/{lng}
 }
 ```
 
-### 3. Get restaurant by Tags
+### 4. Get restaurant by Tags
 
 ```
 GET restaurants/
