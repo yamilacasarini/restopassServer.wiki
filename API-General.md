@@ -5,6 +5,22 @@
 
 **Note 3:** In case none X-Auth-Token header is provide, userId header could be send with user's email. ONLY FOR TESTS.
 
+#### How to run
+
+Play RestoPassApp class in the root of the project. That's it!
+
+#### How to contribute
+
+We use a new branch for each new functionality. PR it to master BEFORE deploying it to the cloud hosting. 
+
+#### How to deploy
+
+The app is hosted in Heroku free cloud. After merging all changes to the master branch, execute "git push heroku master" inside the project's folder. 
+
+#### Architecture highlights to know
+
+All data is store in a cloud-based MongoDB. To achieve this we use Mlab + Mongo Atlas. Before adding a new collection to the code you must create it in the remote DB, otherwise it will fail. For further information on how to contribute to de Mongo Atlas Project contact me! (Yami).
+
 #### Exceptions
 
 All exceptions in this API responses to the following model: 
