@@ -77,3 +77,44 @@ GET restaurants/{lat}/{lng}
    "stars" : "DOUBLE"
 }
 ```
+
+### 3. Get restaurant by Tags
+
+```
+GET restaurants/
+```
+
+##### Request:
+
+```json
+{
+    "tags": ["STRING"],
+    "topMembership": "STRING"
+}
+```
+
+##### Response: 
+
+```json
+{
+   "restaurantId" : "STRING",
+   "name" : "STRING",
+   "img" : "STRING",
+   "address" : "STRING",
+   "latitude" : "DOUBLE",
+   "longitude" : "DOUBLE",
+   "tags" : "[STRING]",
+   "timeTable" : [{ 
+       "openingDays" : "[STRING]",
+       "openingHour" : "STRING",
+       "closingHour" : "STRING"
+     }],
+   "dishes" : [{
+    "name": "STRING",
+    "description": "STRING",
+    "topPlan" : "STRING",
+    "stars" : "DOUBLE"
+}],
+   "stars" : "DOUBLE"
+}
+```
