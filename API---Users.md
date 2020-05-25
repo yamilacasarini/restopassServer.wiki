@@ -41,7 +41,7 @@ POST /users/login
 ```json
 {
     "xAuthToken": "STRING",
-    "XRefreshToken": "STRING"
+    "XRefreshToken": "STRING",
     "user" : "USER"
 }
 ```
@@ -69,7 +69,7 @@ GET /users/refresh
 ```json
 {
     "xAuthToken": "STRING",
-    "XRefreshToken": "STRING"
+    "XRefreshToken": "STRING",
     "user" : "USER"
 }
 ```
