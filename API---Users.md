@@ -36,8 +36,16 @@ POST /users/login
 }
 ```
 
-##### Response: **200 OK**
-##### Headers Response
+##### Response: 
+
+```json
+{
+    "xAuthToken": "STRING",
+    "XRefreshToken": "STRING"
+    "user" : "USER"
+}
+```
+
 - **X-Auth-Token** Access token for future user actions. Expires in 10 minutes from issued.
 - **X-Refresh-Token** Refresh token for expired access token. Never expires. 
 
@@ -56,11 +64,18 @@ GET /users/refresh
 - **X-Auth-Token** Old Access Token.
 - **X-Refresh-Token** Refresh token.
 
-##### Response: **200 OK**
+##### Response: 
 
-##### Headers Response
-- **X-Auth-Token** New access token for future user actions. Expires in 10 minutes from issued.
-- **X-Refresh-Token** New refresh token for expired access token. Never expires. 
+```json
+{
+    "xAuthToken": "STRING",
+    "XRefreshToken": "STRING"
+    "user" : "USER"
+}
+```
+
+- **X-Auth-Token** Access token for future user actions. Expires in 10 minutes from issued.
+- **X-Refresh-Token** Refresh token for expired access token. Never expires. 
 
 ##### Could fail with
 
