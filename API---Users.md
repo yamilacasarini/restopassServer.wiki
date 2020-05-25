@@ -15,7 +15,18 @@ POST /users
 }
 ```
 
-##### Response: **200 OK**
+##### Response: 
+
+```json
+{
+    "xAuthToken": "STRING",
+    "XRefreshToken": "STRING",
+    "user" : "USER"
+}
+```
+
+- **X-Auth-Token** Access token for future user actions. Expires in 10 minutes from issued.
+- **X-Refresh-Token** Refresh token for expired access token. Never expires. 
 
 ##### Could fail with
 
