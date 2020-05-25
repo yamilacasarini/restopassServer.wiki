@@ -7,11 +7,14 @@ POST /memberships
 ##### Request
 
 ```json
-{
+[{
+   "name" : "STRING",
+   "img" : "STRING",
+   "visits" : "INTEGER",
    "membershipId" : "STRING",
    "price" : "STRING",
    "description" : "STRING"
-}
+}]
 ```
 
 **Note:** The field openingDays accept some of BASE,GOLD,PLATINUM.
@@ -28,6 +31,9 @@ GET /memberships
 
 ```json
 [{
+   "name" : "STRING",
+   "img" : "STRING",
+   "visits" : "INTEGER",
    "membershipId" : "STRING",
    "price" : "STRING",
    "description" : "STRING"
