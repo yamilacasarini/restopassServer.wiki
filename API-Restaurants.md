@@ -88,6 +88,7 @@ GET restaurants/
 
 ```json
 {
+    "freeText": "STRING",
     "tags": ["STRING"],
     "topMembership": "STRING"
 }
