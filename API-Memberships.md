@@ -49,9 +49,9 @@ PATCH /memberships/users
 ##### Request: 
 
 ```json
-[{
+{
    "membershipId" : "STRING",
-}]
+}
 ```
 
 **Note:** The field membershipId accept some of BASE,GOLD,PLATINUM.
