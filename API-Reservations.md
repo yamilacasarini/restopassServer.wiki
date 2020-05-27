@@ -11,8 +11,8 @@ POST /reservations
    "reservationId" : "STRING",
    "restaurantId" : "STRING",
    "date" : "DATE",
-   "ownerUser" : "DOUBLE",
-   "qrBase64" : "DOUBLE",
+   "ownerUser" : "STRING",
+   "qrBase64" : "STRING",
    "confirmedUsers" : "[STRING]",
    "toConfirmUsers" : "[STRING]"
 }
@@ -33,8 +33,8 @@ GET reservations/
    "reservationId" : "STRING",
    "restaurantId" : "STRING",
    "date" : "DATE",
-   "ownerUser" : "DOUBLE",
-   "qrBase64" : "DOUBLE",
+   "ownerUser" : "STRING",
+   "qrBase64" : "STRING",
    "confirmedUsers" : "[STRING]",
    "toConfirmUsers" : "[STRING]"
 }]
