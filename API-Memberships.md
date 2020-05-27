@@ -17,7 +17,7 @@ POST /memberships
 }]
 ```
 
-**Note:** The field openingDays accept some of BASE,GOLD,PLATINUM.
+**Note:** The field membershipId accept some of BASE,GOLD,PLATINUM.
 
 ##### Response: **200 OK**
 
@@ -39,3 +39,21 @@ GET /memberships
    "description" : "STRING"
 }]
 ```
+
+### 3. Update user membership
+
+```
+PATCH /memberships/users
+```
+
+##### Request: 
+
+```json
+[{
+   "membershipId" : "STRING",
+}]
+```
+
+**Note:** The field membershipId accept some of BASE,GOLD,PLATINUM.
+
+##### Response: **200 OK**
