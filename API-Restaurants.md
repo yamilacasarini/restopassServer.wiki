@@ -131,7 +131,7 @@ GET restaurants/tags
 ```json
 {
    "memberships" : ["STRING"],
-   "tags" : "Map("STRING",["STRING"])"
+   "tags" : "Map(STRING,[STRING])"
 }
 ```
 
