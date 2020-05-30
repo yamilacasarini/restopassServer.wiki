@@ -1,3 +1,18 @@
+User entity
+
+```json
+{
+    "email": "STRING",
+    "password": "STRING",
+    "name": "STRING",
+    "lastName": "STRING",
+    "creditCard": "STRING",
+    "visits" : "INTEGER",
+    "actualMembership" : "STRING",
+    "secondaryEmails" : ["STRING"]
+}
+```
+
 ### 1. Register new user
 
 ```
