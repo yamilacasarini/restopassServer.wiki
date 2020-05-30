@@ -1,5 +1,6 @@
 Restaurants Entity
 
+```json
 {
    "restaurantId" : "STRING",
    "name" : "STRING",
@@ -21,6 +22,7 @@ Restaurants Entity
 }],
    "stars" : "DOUBLE"
 }
+```
 
 ### 1. Register new restaurant
 
