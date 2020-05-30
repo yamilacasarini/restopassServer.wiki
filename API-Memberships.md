@@ -50,7 +50,7 @@ PATCH /memberships/users
 
 ```json
 {
-   "membershipId" : "STRING",
+   "membershipId" : "STRING"
 }
 ```
 
