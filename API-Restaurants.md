@@ -1,3 +1,27 @@
+Restaurants Entity
+
+{
+   "restaurantId" : "STRING",
+   "name" : "STRING",
+   "img" : "STRING",
+   "address" : "STRING",
+   "latitude" : "DOUBLE",
+   "longitude" : "DOUBLE",
+   "tags" : "[STRING]",
+   "timeTable" : [{ 
+       "openingDays" : "[STRING]",
+       "openingHour" : "STRING",
+       "closingHour" : "STRING"
+     }],
+   "dishes" : [{
+    "name": "STRING",
+    "description": "STRING",
+    "topPlan" : "STRING",
+    "stars" : "DOUBLE"
+}],
+   "stars" : "DOUBLE"
+}
+
 ### 1. Register new restaurant
 
 ```
@@ -55,27 +79,7 @@ GET restaurants/{lat}/{lng}
 ##### Response: 
 
 ```json
-[{
-   "restaurantId" : "STRING",
-   "name" : "STRING",
-   "img" : "STRING",
-   "address" : "STRING",
-   "latitude" : "DOUBLE",
-   "longitude" : "DOUBLE",
-   "tags" : "[STRING]",
-   "timeTable" : [{ 
-       "openingDays" : "[STRING]",
-       "openingHour" : "STRING",
-       "closingHour" : "STRING"
-     }],
-   "dishes" : [{
-    "name": "STRING",
-    "description": "STRING",
-    "topPlan" : "STRING",
-    "stars" : "DOUBLE"
-}],
-   "stars" : "DOUBLE"
-}]
+[RESTAURANT]
 ```
 
 ### 4. Get restaurant by Tags
@@ -97,27 +101,7 @@ GET restaurants/
 ##### Response: 
 
 ```json
-[{
-   "restaurantId" : "STRING",
-   "name" : "STRING",
-   "img" : "STRING",
-   "address" : "STRING",
-   "latitude" : "DOUBLE",
-   "longitude" : "DOUBLE",
-   "tags" : "[STRING]",
-   "timeTable" : [{ 
-       "openingDays" : "[STRING]",
-       "openingHour" : "STRING",
-       "closingHour" : "STRING"
-     }],
-   "dishes" : [{
-    "name": "STRING",
-    "description": "STRING",
-    "topPlan" : "STRING",
-    "stars" : "DOUBLE"
-}],
-   "stars" : "DOUBLE"
-}]
+[RESTAURANT]
 ```
 
 ### 5. Get filter tags
