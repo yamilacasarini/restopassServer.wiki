@@ -119,3 +119,21 @@ GET restaurants/
    "stars" : "DOUBLE"
 }]
 ```
+
+### 5. Get filter tags
+
+```
+GET restaurants/tags
+```
+
+##### Response: 
+
+```json
+{
+   "memberships" : ["STRING"],
+   "tags" : "Map("name",["STRING"])"
+}
+```
+
+**Note:** The field tags is a Map of the titles of tags and the list of them as string.
+
