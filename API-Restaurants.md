@@ -81,7 +81,7 @@ GET restaurants/{lat}/{lng}
 ##### Response: 
 
 ```json
-[RESTAURANT]
+["RESTAURANT"]
 ```
 
 ### 4. Get restaurant by Tags
@@ -103,7 +103,7 @@ GET restaurants/
 ##### Response: 
 
 ```json
-[RESTAURANT]
+["RESTAURANT"]
 ```
 
 ### 5. Get filter tags
