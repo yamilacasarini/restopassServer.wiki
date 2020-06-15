@@ -129,3 +129,30 @@ GET restaurants/tags
 
 **Note:** The field tags is a Map of the titles of tags and the list of them as string.
 
+### 6. Get restaurant by id
+
+```
+GET restaurants/{restaurantId}
+```
+
+##### Response: 
+
+```json
+{
+"RESTAURANT"
+}
+```
+
+### 7. Get all restaurants favorites for an user
+
+```
+GET restaurants/favorites
+```
+
+##### Response: 
+
+```json
+["RESTAURANT"]
+```
+
+
