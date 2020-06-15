@@ -11,13 +11,13 @@ POST /memberships
    "name" : "STRING",
    "img" : "STRING",
    "visits" : "INTEGER",
-   "membershipId" : "STRING",
+   "membershipId" : "INTEGER",
+   "membershipName" : "STRING",
    "price" : "STRING",
    "description" : "STRING"
 }]
 ```
 
-**Note:** The field membershipId accept some of BASE,GOLD,PLATINUM.
 
 ##### Response: **200 OK**
 
@@ -30,14 +30,22 @@ GET /memberships
 ##### Response: 
 
 ```json
-[{
+[ "actualMembership" : {
    "name" : "STRING",
    "img" : "STRING",
    "visits" : "INTEGER",
    "membershipId" : "STRING",
    "price" : "STRING",
    "description" : "STRING"
-}]
+},
+ "memberships": [{
+   "name" : "STRING",
+   "img" : "STRING",
+   "visits" : "INTEGER",
+   "membershipId" : "STRING",
+   "price" : "STRING",
+   "description" : "STRING"
+}]]
 ```
 
 ### 3. Update user membership
