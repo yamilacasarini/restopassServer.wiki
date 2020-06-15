@@ -30,7 +30,7 @@ GET /memberships
 ##### Response: 
 
 ```json
-[ "actualMembership" : {
+{ "actualMembership" : {
    "name" : "STRING",
    "img" : "STRING",
    "visits" : "INTEGER",
@@ -45,7 +45,7 @@ GET /memberships
    "membershipId" : "STRING",
    "price" : "STRING",
    "description" : "STRING"
-}]]
+}]}
 ```
 
 ### 3. Update user membership
