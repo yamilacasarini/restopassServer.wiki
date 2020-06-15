@@ -62,6 +62,6 @@ PATCH /memberships/users
 }
 ```
 
-**Note:** The field membershipId accept some of BASE,GOLD,PLATINUM.
+**Note:** The field _membershipId_ accept some of BASE,GOLD,PLATINUM.
 
 ##### Response: **200 OK**
