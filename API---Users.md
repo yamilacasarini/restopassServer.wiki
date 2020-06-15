@@ -9,7 +9,8 @@ User entity
     "creditCard": "STRING",
     "visits" : "INTEGER",
     "actualMembership" : "STRING",
-    "secondaryEmails" : ["STRING"]
+    "secondaryEmails" : ["STRING"],
+    "favoriteRestaurants" : ["STRING"]
 }
 ```
 
@@ -106,3 +107,17 @@ GET /users/refresh
 ##### Could fail with
 
 - **40004** Invalid access or refresh token
+
+### 4. Add a restaurant to user's favorites
+```
+POST /users/favorite/{restaurantId}
+```
+
+##### Response: 200 OK
+
+### 5. Remove a restaurants from user's favorites
+```
+POST /users/unfavorite/{restaurantId}
+```
+
+##### Response: 200 OK
