@@ -122,7 +122,7 @@ GET restaurants/tags
 
 ```json
 {
-   "memberships" : ["[MEMBERSHIP](https://github.com/yamilacasarini/restopassServer/wiki/API-Memberships#request)"],
+   "memberships" : ["MEMBERSHIP"],
    "tags" : "Map(STRING,[STRING])"
 }
 ```
