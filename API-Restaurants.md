@@ -65,7 +65,7 @@ POST restaurants/dishes/{restaurantId}
 {
     "name": "STRING",
     "description": "STRING",
-    "topMembership" : "STRING"
+    "topMembership" : "STRING",
     "img" : "STRING"
 }
 ```
