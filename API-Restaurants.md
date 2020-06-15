@@ -107,6 +107,8 @@ GET restaurants/
 }
 ```
 
+**Note:** The field _freeText_, _tags_ and _topMembership_ are optional. Fields _lat_ and _lng_ are MANDATORY.
+
 ##### Response: 
 
 ```json
@@ -128,7 +130,7 @@ GET restaurants/tags
 }
 ```
 
-**Note:** The field tags is a Map of the titles of tags and the list of them as string.
+**Note:** The field _tags_ is a Map of the titles of tags and the list of them as string.
 
 ### 6. Get restaurant by id
 
