@@ -17,7 +17,8 @@ Restaurants Entity
    "dishes" : [{
     "name": "STRING",
     "description": "STRING",
-    "topPlan" : "STRING",
+    "topMembership" : "INTEGER",
+    "topMembershipName" : "STRING",
     "stars" : "DOUBLE"
 }],
    "stars" : "DOUBLE"
@@ -65,13 +66,16 @@ POST restaurants/dishes/{restaurantId}
     "name": "STRING",
     "description": "STRING",
     "topMembership" : "STRING"
+    "img" : "STRING"
 }
 ```
+**Note:** All fields are MANDATORY
 **Note:** The field topMembership accept one of BASIC,GOLD,PLATINUM
 
 
 ##### Response: **200 OK**
 
+DEPRECATED - MUST USE [Restaurants by tag endpoint](https://github.com/yamilacasarini/restopassServer/wiki/API-Restaurants#4-get-restaurant-by-tags)
 ### 3. Get restaurant inside a Radius
 
 ```
@@ -94,6 +98,8 @@ GET restaurants/
 
 ```json
 {
+    "lat" : "DOUBLE",
+    "lng" : "DOUBLE",
     "freeText": "STRING",
     "tags": ["STRING"],
     "topMembership": "STRING"
@@ -116,7 +122,7 @@ GET restaurants/tags
 
 ```json
 {
-   "memberships" : ["STRING"],
+   "memberships" : ["[MEMBERSHIP](https://github.com/yamilacasarini/restopassServer/wiki/API-Memberships#request)"],
    "tags" : "Map(STRING,[STRING])"
 }
 ```
