@@ -69,7 +69,7 @@ POST restaurants/dishes/{restaurantId}
     "img" : "STRING"
 }
 ```
-**Note:** All fields are MANDATORY
+**Note:** All fields are MANDATORY.
 **Note:** The field topMembership accept one of BASIC,GOLD,PLATINUM
 
 
