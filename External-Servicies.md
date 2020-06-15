@@ -5,7 +5,7 @@ Here we describe interaction we have with external servicies.
 We use the module **Cloud Messaging** that Firebase provides to send push notifications to our users. 
 We use _Data notifications_ with the following models for the _data_ field. 
 
-**Reservation Data **
+**Reservation Data**
 ```json
 {
    "title" : "STRING",
@@ -17,7 +17,7 @@ We use _Data notifications_ with the following models for the _data_ field.
 
 **Note:** The field _type_ may be some of CANCEL_RESERVATION, INVITE_RESERVATION, CONFIRMED_RESERVATION
 
-**Score Data **
+**Score Data**
 ```json
 {
    "title" : "STRING",
