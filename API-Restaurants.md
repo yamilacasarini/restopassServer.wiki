@@ -75,8 +75,9 @@ POST restaurants/dishes/{restaurantId}
 
 ##### Response: **200 OK**
 
-DEPRECATED - MUST USE [Restaurants by tag endpoint](https://github.com/yamilacasarini/restopassServer/wiki/API-Restaurants#4-get-restaurant-by-tags)
 ### 3. Get restaurant inside a Radius
+
+!!!DEPRECATED - MUST USE [Restaurants by tag endpoint](https://github.com/yamilacasarini/restopassServer/wiki/API-Restaurants#4-get-restaurant-by-tags)
 
 ```
 GET restaurants/{lat}/{lng}
