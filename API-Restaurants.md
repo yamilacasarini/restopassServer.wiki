@@ -17,8 +17,8 @@ Restaurants Entity
    "dishes" : [{
     "name": "STRING",
     "description": "STRING",
-    "topMembership" : "INTEGER",
-    "topMembershipName" : "STRING",
+    "baseMembership" : "INTEGER",
+    "baseMembershipName" : "STRING",
     "stars" : "DOUBLE"
 }],
    "stars" : "DOUBLE"
@@ -65,7 +65,7 @@ POST restaurants/dishes/{restaurantId}
 {
     "name": "STRING",
     "description": "STRING",
-    "topMembership" : "STRING",
+    "baseMembership" : "STRING",
     "img" : "STRING"
 }
 ```
