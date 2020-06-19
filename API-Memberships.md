@@ -58,10 +58,7 @@ PATCH /memberships/users
 
 ```json
 {
-   "membershipId" : "STRING"
+   "membershipId" : "INTEGER"
 }
 ```
-
-**Note:** The field _membershipId_ accept some of BASE,GOLD,PLATINUM.
-
 ##### Response: **200 OK**
