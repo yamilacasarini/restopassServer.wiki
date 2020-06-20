@@ -103,7 +103,7 @@ GET restaurants/
     "lng" : "DOUBLE",
     "freeText": "STRING",
     "tags": ["STRING"],
-    "topMembership": "STRING"
+    "topMembership": "INTEGER"
 }
 ```
 
