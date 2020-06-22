@@ -159,4 +159,24 @@ GET restaurants/favorites
 ["RESTAURANT"]
 ```
 
+### 8. Score a restaurant and a Dish
+
+```
+GET restaurants/score
+```
+
+##### Request: 
+
+```json
+{
+   "restaurantId" : "STRING",
+   "dishId" : "STRING",
+   "restaurantStars" : "STRING",
+   "dishStars" : "STRING"
+}
+```
+
+##### Response: 200 OK 
+
+
 
