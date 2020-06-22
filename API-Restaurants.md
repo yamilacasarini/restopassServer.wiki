@@ -20,9 +20,9 @@ Restaurants Entity
     "description": "STRING",
     "baseMembership" : "INTEGER",
     "baseMembershipName" : "STRING",
-    "stars" : "DOUBLE"
+    "stars" : "FLOAT"
 }],
-   "stars" : "DOUBLE"
+   "stars" : "FLOAT"
 }
 ```
 
