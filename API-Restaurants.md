@@ -15,6 +15,7 @@ Restaurants Entity
        "closingHour" : "STRING"
      }],
    "dishes" : [{
+    "dishId" : "STRING",
     "name": "STRING",
     "description": "STRING",
     "baseMembership" : "INTEGER",
