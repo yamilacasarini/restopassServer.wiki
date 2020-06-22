@@ -162,7 +162,7 @@ GET restaurants/favorites
 ### 8. Score a restaurant and a Dish
 
 ```
-GET restaurants/score
+POST restaurants/score
 ```
 
 ##### Request: 
