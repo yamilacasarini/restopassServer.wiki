@@ -171,8 +171,8 @@ GET restaurants/score
 {
    "restaurantId" : "STRING",
    "dishId" : "STRING",
-   "restaurantStars" : "STRING",
-   "dishStars" : "STRING"
+   "starsRestaurant" : "STRING",
+   "starsDish" : "STRING"
 }
 ```
 
