@@ -171,8 +171,8 @@ POST restaurants/score
 {
    "restaurantId" : "STRING",
    "dishId" : "STRING",
-   "starsRestaurant" : "FLOAT",
-   "starsDish" : "FLOAT"
+   "starsRestaurant" : "INTEGER",
+   "starsDish" : "INTEGER"
 }
 ```
 
