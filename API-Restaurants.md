@@ -57,7 +57,7 @@ POST /restaurants
 ### 2. Add dishes
 
 ```
-POST restaurants/dishes/{restaurantId}
+PATCH restaurants/dishes/{restaurantId}
 ```
 
 ##### Request
