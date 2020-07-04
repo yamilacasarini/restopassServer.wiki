@@ -11,9 +11,12 @@ Restaurants Entity
    "tags" : "[STRING]",
    "timeTable" : [{ 
        "openingDays" : "[STRING]",
-       "openingHour" : "STRING",
-       "closingHour" : "STRING"
-     }],
+       "pairHours" : {
+               "openingHour" : "INTEGER",
+               "openingMinute" : "INTEGER",
+               "closingHour" : "INTEGER", 
+               "closingMinute" : "INTEGER"
+      }}],
    "dishes" : [{
     "dishId" : "STRING",
     "name": "STRING",
@@ -44,9 +47,12 @@ POST /restaurants
    "tags" : "[STRING]",
    "timeTable" : [{ 
        "openingDays" : "[STRING]",
-       "openingHour" : "STRING",
-       "closingHour" : "STRING"
-     }]
+       "pairHours" : {
+               "openingHour" : "INTEGER",
+               "openingMinute" : "INTEGER",
+               "closingHour" : "INTEGER", 
+               "closingMinute" : "INTEGER"
+      }}]
 }
 ```
 
