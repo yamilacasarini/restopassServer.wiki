@@ -208,5 +208,25 @@ PATCH restaurants/timetable/{restaurantId}
 ##### Response: 200 OK 
 
 
+### 10. Generate slots available for making reservations on a restaurant
+
+```
+POST restaurants/config
+```
+
+##### Request: 
+
+```json
+{
+  "restaurantId" : "STRING",
+    "tablesPerShift" : "INTEGER",
+    "minutesGap" : "INTEGER",
+    "maxDiners" : "INTEGER"
+}
+```
+
+##### Response: 200 OK 
+
+
 
 
