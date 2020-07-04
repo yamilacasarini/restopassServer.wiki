@@ -31,7 +31,7 @@ Restaurants Entity
 
 ### 1. How to create a new restaurant?
 
-* You must [register a new restaurant](https://github.com/yamilacasarini/restopassServer/wiki/API-Restaurants#1-register-new-restaurant). All fields on the request are mandatory, including dishes but for your convenience, it could be done in the next step. 
+* You must [register a new restaurant](https://github.com/yamilacasarini/restopassServer/wiki/API-Restaurants#1-register-new-restaurant). All fields on the request are mandatory, including dishes, but for your convenience it could be done in the next step. 
 * Then, you must [add dishes](https://github.com/yamilacasarini/restopassServer/wiki/API-Restaurants#2-add-dishes). 
 * Finally, you must [create the restaurant config](https://github.com/yamilacasarini/restopassServer/wiki/API-Restaurants#10-generate-slots-available-for-making-reservations-on-a-restaurant) in order to make it available for reservations. 
 
