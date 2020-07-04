@@ -24,9 +24,9 @@ After merging all changes to the master branch, execute "git push heroku master"
 
 #### Architecture highlights to know
 
-All data is store in a cloud-based MongoDB. To achieve this we use Mlab + Mongo Atlas. Before adding a new collection to the code you must create it in the remote DB, otherwise it will fail. 
+All data is store in a cloud-based MongoDB. To achieve this we use Mlab + Mongo Atlas. Before adding a new collection to the code you must create it in the remote DB, otherwise it will fail. You need permissions for making changes on Mongo Atlas repository.
 
-The app is hosted in Heroku free cloud in Restopass Project. If the domain is not working, maybe the dyno went to sleep. You need permissions to wake him up.
+The app is hosted in Heroku free cloud in Restopass Project. If the domain is not working, maybe the dyno went to sleep, give him a little time to wake up. You need permissions for making changes on Heroku repository.
 
 For further information on how to contribute to the Mongo Atlas Project or Heroku Project contact me! (Yami).
 
