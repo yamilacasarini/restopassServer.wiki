@@ -184,7 +184,7 @@ POST restaurants/score
 
 ##### Response: 200 OK 
 
-### 8. Update timetable of a restaurant 
+### 9. Update timetable of a restaurant 
 
 ```
 PATCH restaurants/timetable/{restaurantId}
