@@ -184,5 +184,29 @@ POST restaurants/score
 
 ##### Response: 200 OK 
 
+### 8. Update timetable of a restaurant 
+
+```
+PATCH restaurants/timetable/{restaurantId}
+```
+
+##### Request: 
+
+```json
+{
+   "timeTable" : [{ 
+       "openingDays" : "[STRING]",
+       "pairHours" : {
+               "openingHour" : "INTEGER",
+               "openingMinute" : "INTEGER",
+               "closingHour" : "INTEGER", 
+               "closingMinute" : "INTEGER"
+      }}]
+}
+```
+
+##### Response: 200 OK 
+
+
 
 
