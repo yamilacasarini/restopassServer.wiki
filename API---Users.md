@@ -14,7 +14,7 @@ User entity
 }
 ```
 
-### 1. Register new user
+### 1. Register new user (RestoPass account)
 
 ```
 POST /users
@@ -48,7 +48,7 @@ POST /users
 
 - **40002** User Already created
 
-### 2. Login User
+### 2. Login User (RestoPass account)
 
 ```
 POST /users/login
@@ -79,6 +79,38 @@ POST /users/login
 ##### Could fail with
 
 - **40001** Invalid username or password
+
+### 3. Login/Create User (Google account)
+
+```
+POST /users/login/google
+```
+
+##### Request
+
+```json
+{
+    "googleToken": "STRING"
+}
+```
+
+##### Response: 
+
+```json
+{
+    "xAuthToken": "STRING",
+    "XRefreshToken": "STRING",
+    "user" : "USER"
+}
+```
+
+- **X-Auth-Token** Access token for future user actions. Expires in 10 minutes from issued.
+- **X-Refresh-Token** Refresh token for expired access token. Never expires. 
+
+##### Could fail with
+
+- **40006** Invalid Google verification user
+
 
 ### 3. Refresh Access Token
 
