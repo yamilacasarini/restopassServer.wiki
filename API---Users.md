@@ -37,7 +37,8 @@ POST /users
 {
     "xAuthToken": "STRING",
     "XRefreshToken": "STRING",
-    "user" : "USER"
+    "user" : "USER",
+    "isCreation" : "BOOLEAN"
 }
 ```
 
@@ -69,7 +70,8 @@ POST /users/login
 {
     "xAuthToken": "STRING",
     "XRefreshToken": "STRING",
-    "user" : "USER"
+    "user" : "USER",
+    "isCreation" : "BOOLEAN"
 }
 ```
 
@@ -100,7 +102,8 @@ POST /users/login/google
 {
     "xAuthToken": "STRING",
     "XRefreshToken": "STRING",
-    "user" : "USER"
+    "user" : "USER",
+    "isCreation" : "BOOLEAN"
 }
 ```
 
@@ -129,7 +132,8 @@ GET /users/refresh
 {
     "xAuthToken": "STRING",
     "XRefreshToken": "STRING",
-    "user" : "USER"
+    "user" : "USER",
+    "isCreation" : "BOOLEAN"
 }
 ```
 
