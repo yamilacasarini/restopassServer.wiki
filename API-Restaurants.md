@@ -23,7 +23,8 @@ Restaurants Entity
     "description": "STRING",
     "baseMembership" : "INTEGER",
     "baseMembershipName" : "STRING",
-    "stars" : "FLOAT"
+    "stars" : "FLOAT",
+    "hoursToCancel": "INTEGER"
 }],
    "stars" : "FLOAT"
 }
@@ -51,6 +52,7 @@ POST /restaurants
    "latitude" : "DOUBLE",
    "longitude" : "DOUBLE",
    "tags" : "[STRING]",
+   "hoursToCancel":"INTEGER",
    "timeTable" : [{ 
        "openingDays" : "[STRING]",
        "pairHours" : {
