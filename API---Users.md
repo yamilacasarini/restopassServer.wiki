@@ -112,7 +112,7 @@ POST /users/login/google
 - **40006** Invalid Google verification user
 
 
-### 3. Refresh Access Token
+### 4. Refresh Access Token
 
 ```
 GET /users/refresh
@@ -140,14 +140,14 @@ GET /users/refresh
 
 - **40004** Invalid access or refresh token
 
-### 4. Add a restaurant to user's favorites
+### 5. Add a restaurant to user's favorites
 ```
 POST /users/favorite/{restaurantId}
 ```
 
 ##### Response: 200 OK
 
-### 5. Remove a restaurants from user's favorites
+### 6. Remove a restaurants from user's favorites
 ```
 POST /users/unfavorite/{restaurantId}
 ```
