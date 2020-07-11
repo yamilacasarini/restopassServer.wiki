@@ -68,12 +68,4 @@ PATCH /memberships/users
 ```
 DELETE /memberships/users
 ```
-
-##### Request: 
-
-```json
-{
-   "membershipId" : "INTEGER"
-}
-```
 ##### Response: **200 OK**
