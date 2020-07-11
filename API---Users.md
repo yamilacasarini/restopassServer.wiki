@@ -157,3 +157,21 @@ POST /users/unfavorite/{restaurantId}
 ```
 
 ##### Response: 200 OK
+
+### 7. Edit user information
+```
+PATCH /users
+```
+
+##### Request
+
+```json
+{
+    "name":"STRING",
+    "password":"STRING",
+    "secondaryEmail":"STRING",
+    "lastname":"STRING"
+}
+```
+
+##### Response: 200 OK
