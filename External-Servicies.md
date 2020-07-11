@@ -28,3 +28,5 @@ We use _Data notifications_ with the following models for the _data_ field.
 ```
 
 **Note:** The field _type_ may be some of SCORE_EXPERIENCE
+
+We use the module **Storage** for our static images. Dynamically created images, such as QR for reservations, are in MongoDB as base 64 Strings.
