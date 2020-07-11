@@ -1,6 +1,8 @@
 Here we describe interaction we have with external servicies. 
 
-### 1. Firebase
+## 1. Firebase
+
+### Push Notifications
 
 We use the module **Cloud Messaging** that Firebase provides to send push notifications to our users. 
 We use _Data notifications_ with the following models for the _data_ field. 
@@ -28,5 +30,7 @@ We use _Data notifications_ with the following models for the _data_ field.
 ```
 
 **Note:** The field _type_ may be some of SCORE_EXPERIENCE
+
+### Statics Storage 
 
 We use the module **Storage** for our static images. Dynamically created images, such as QR for reservations, are in MongoDB as base 64 Strings.
