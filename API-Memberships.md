@@ -62,3 +62,18 @@ PATCH /memberships/users
 }
 ```
 ##### Response: **200 OK**
+
+### 4. Delete user membership
+
+```
+DELETE /memberships/users
+```
+
+##### Request: 
+
+```json
+{
+   "membershipId" : "INTEGER"
+}
+```
+##### Response: **200 OK**
