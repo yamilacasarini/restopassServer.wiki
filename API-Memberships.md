@@ -51,7 +51,7 @@ GET /memberships
 ### 3. Update user membership
 
 ```
-PATCH /memberships/users
+PATCH /memberships
 ```
 
 ##### Request: 
