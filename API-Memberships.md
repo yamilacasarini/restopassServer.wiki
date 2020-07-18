@@ -66,6 +66,6 @@ PATCH /memberships
 ### 4. Delete user membership
 
 ```
-DELETE /memberships/users
+DELETE /memberships
 ```
 ##### Response: **200 OK**
