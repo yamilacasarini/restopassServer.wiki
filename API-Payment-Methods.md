@@ -1,4 +1,4 @@
-### 1. GET User Payment
+### 1. Get User Payment
 
 ```
 GET /users/payment
