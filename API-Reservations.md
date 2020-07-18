@@ -32,6 +32,11 @@ GET reservations/
 [{
    "reservationId" : "STRING",
    "restaurantId" : "STRING",
+   "restaurantName" : "STRING",
+   "img": "STRING",
+   "restaurantAddress": "STRING",
+   "dinners" : "INTEGER",
+   "isInvitation" : "BOOLEAN",
    "date" : "DATE",
    "ownerUser" : "STRING",
    "qrBase64" : "STRING",
