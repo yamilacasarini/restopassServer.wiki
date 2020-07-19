@@ -61,7 +61,7 @@ PATCH reservations/done/{reservationId}
 
 ##### Response: **200 OK**
 
-### 5. Confirm invitation
+### 5. Confirm invitation (from App)
 
 ```
 PATCH reservations/confirm/{reservationId}
@@ -69,7 +69,16 @@ PATCH reservations/confirm/{reservationId}
 
 ##### Response: **200 OK**
 
-### 6. Reject invitation
+### 6. Confirm invitation (from Email)
+
+```
+PATCH reservations/confirm/{reservationId}/{userId}
+```
+
+##### Response: **Confirm Reservation WEB**
+
+
+### 7. Reject invitation
 
 ```
 PATCH reservations/reject/{reservationId}
