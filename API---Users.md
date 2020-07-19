@@ -170,8 +170,21 @@ PATCH /users
     "name":"STRING",
     "password":"STRING",
     "secondaryEmail":"STRING",
-    "lastname":"STRING"
+    "lastName":"STRING"
 }
 ```
 
 ##### Response: 200 OK
+
+### 8. Check if user can be added to a reservation
+```
+POST /users/check/{userId}/{baseMembership}
+```
+
+##### Response: 200 OK
+
+##### Could fail with
+
+- **40401** User Not Found
+- **40102** Restaurant not in User's Membership
+
