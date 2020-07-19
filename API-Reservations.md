@@ -49,7 +49,32 @@ GET reservations/
 }]
 ```
 
-### 3. Cancel a reservation
+### 3. Get historic reservations by user
+
+```
+GET reservations/history
+```
+
+##### Response
+
+```json
+[{
+   "reservationId" : "STRING",
+   "restaurantId" : "STRING",
+   "restaurantName" : "STRING",
+   "img": "STRING",
+   "restaurantAddress": "STRING",
+   "dinners" : "INTEGER",
+   "isInvitation" : "BOOLEAN",
+   "date" : "DATE",
+   "ownerUser" : "STRING",
+   "qrBase64" : "STRING",
+   "confirmedUsers" : "[STRING]",
+   "toConfirmUsers" : "[STRING]"
+}]
+```
+
+### 4. Cancel a reservation
 
 ```
 PATCH reservations/cancel/{reservationId}
@@ -57,7 +82,7 @@ PATCH reservations/cancel/{reservationId}
 
 ##### Response: **200 OK**
 
-### 4. Done reservation
+### 5. Done reservation
 
 ```
 PATCH reservations/done/{reservationId}
@@ -65,7 +90,7 @@ PATCH reservations/done/{reservationId}
 
 ##### Response: **200 OK**
 
-### 5. Confirm invitation (from App)
+### 6. Confirm invitation (from App)
 
 ```
 PATCH reservations/confirm/{reservationId}
@@ -73,7 +98,7 @@ PATCH reservations/confirm/{reservationId}
 
 ##### Response: **200 OK**
 
-### 6. Confirm invitation (from Email)
+### 7. Confirm invitation (from Email)
 
 ```
 PATCH reservations/confirm/{reservationId}/{userId}
@@ -82,7 +107,7 @@ PATCH reservations/confirm/{reservationId}/{userId}
 ##### Response: **Confirm Reservation WEB**
 
 
-### 7. Reject invitation
+### 8. Reject invitation
 
 ```
 PATCH reservations/reject/{reservationId}
