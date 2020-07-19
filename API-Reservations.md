@@ -60,3 +60,20 @@ PATCH reservations/done/{reservationId}
 ```
 
 ##### Response: **200 OK**
+
+### 5. Confirm invitation
+
+```
+PATCH reservations/confirm/{reservationId}
+```
+
+##### Response: **200 OK**
+
+### 6. Reject invitation
+
+```
+PATCH reservations/reject/{reservationId}
+```
+
+##### Response: **200 OK**
+
