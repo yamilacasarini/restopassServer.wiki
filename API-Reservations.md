@@ -20,6 +20,10 @@ POST /reservations
 
 ##### Response: **200 OK**
 
+##### Could fail with
+
+- **40404** Last table already booked
+
 ### 2. Get reservation by user
 
 ```
