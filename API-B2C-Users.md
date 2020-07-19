@@ -41,7 +41,7 @@ POST /users/b2c
 
 **Note:** All fields are MANDATORY. Company Name is UNIQUE.
 
-##### Response: 200 OK
+##### Response: **200 OK**
 
 ### 2. Update list of discounts for a company
 
@@ -60,5 +60,5 @@ PATCH /users/b2c
 
 **Note:** All fields are MANDATORY.
 
-##### Response: 200 OK
+##### Response: **200 OK**
 
