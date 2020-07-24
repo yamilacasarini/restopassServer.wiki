@@ -61,11 +61,28 @@ PATCH /memberships
    "membershipId" : "INTEGER"
 }
 ```
-##### Response: **200 OK**
+##### Response: 
+
+```json
+{
+   "dateChanged" : "STRING"
+}
+```
+
+**Note:** It returns the enrolled date.
 
 ### 4. Delete user membership
 
 ```
 DELETE /memberships
 ```
-##### Response: **200 OK**
+
+##### Response: 
+
+```json
+{
+   "dateChanged" : "STRING"
+}
+```
+
+**Note:** It returns the membership finalize date. The user may be able to make reservations until that date.
