@@ -85,4 +85,4 @@ DELETE /memberships
 }
 ```
 
-**Note:** It returns the membership finalize date. The user may be able to make reservations until that date.
+**Note:** It returns the membership finalize date. The user can make reservations until that date.
