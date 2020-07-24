@@ -33,4 +33,4 @@ We use _Data notifications_ with the following models for the _data_ field.
 
 ### Statics Storage 
 
-We use the module **Storage** for our static images. Dynamically created images, such as QR for reservations, are in MongoDB as base 64 Strings.
+We use the module **Storage** for our static images. Dynamically created images, such as QR for reservations, are storage in MongoDB as base 64 Strings.
