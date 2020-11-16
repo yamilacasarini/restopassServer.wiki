@@ -5,7 +5,7 @@ B2B Employer User entity
     "companyId": "STRING",
     "companyName": "STRING",
     "percentageDiscountPerMembership": ["FLOAT"],
-    "employeeEmails": ["STRING"]
+    "employeesEmails": ["STRING"]
 }
 ```
 
