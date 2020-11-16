@@ -1,4 +1,4 @@
-B2C Employer User entity
+B2B Employer User entity
 
 ```json
 {
@@ -9,7 +9,7 @@ B2C Employer User entity
 }
 ```
 
-B2C Employee User entity
+B2B Employee User entity
 
 ```json
 {
@@ -19,16 +19,16 @@ B2C Employee User entity
 ```
 
 
-### 1. How to create a new B2C User Employee?
+### 1. How to create a new B2B User Employee?
 
 * User's email must be included in _employeeEmails_ field in their Employer User. It could be added at any time, server will check if user exists and update state if necessary.
 * If Employer User is created AFTER Employee User creation, the server will update their state. 
-* If Employer User is created BEFORE Employee User creation, the employee will be created as B2CUser. 
+* If Employer User is created BEFORE Employee User creation, the employee will be created as B2BUser. 
 
 ### 1. Register new employer
 
 ```
-POST /users/b2c
+POST /users/b2b
 ```
 
 ##### Request
@@ -46,7 +46,7 @@ POST /users/b2c
 ### 2. Update list of discounts for a company
 
 ```
-PATCH /users/b2c
+PATCH /users/b2b
 ```
 
 ##### Request
